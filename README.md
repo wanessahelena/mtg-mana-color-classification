@@ -62,7 +62,7 @@ Notebook destinado à etapa de **classificação das imagens segmentadas**, util
 * **NumPy**
 * **Matplotlib**
 * **Scikit-learn**
-* **TensorFlow / Keras** *(caso tenha sido utilizado no notebook de classificação)*
+* **TensorFlow**
 
 ---
 
